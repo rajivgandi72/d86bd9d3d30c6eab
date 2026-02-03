@@ -1,0 +1,322 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1436
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.42,0:00:04.38,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:00:15.52,0:00:17.15,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:33.62,0:00:35.66,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:00:55.93,0:00:57.72,Default,,0,0,0,,[lightning crashing]
+Dialogue: 0,0:01:02.27,0:01:04.52,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:01:14.78,0:01:17.83,Default,,0,0,0,,[wind whooshing]
+Dialogue: 0,0:01:35.30,0:01:37.22,Default,,0,0,0,,[engine rumbling]
+Dialogue: 0,0:01:38.43,0:01:40.77,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:01:40.81,0:01:42.27,Default,,0,0,0,,Keep her steady.
+Dialogue: 0,0:01:43.52,0:01:45.65,Default,,0,0,0,,Now, crank her
+Dialogue: 0,0:01:45.69,0:01:47.73,Default,,0,0,0,,[squeaking]
+Dialogue: 0,0:01:50.24,0:01:52.58,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:01:52.61,0:01:53.86,Default,,0,0,0,,wham
+Dialogue: 0,0:01:53.91,0:01:55.62,Default,,0,0,0,,splat splat splat
+Dialogue: 0,0:02:03.33,0:02:04.58,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:02:07.25,0:02:08.54,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:02:12.93,0:02:15.02,Default,,0,0,0,,[chomping]
+Dialogue: 0,0:02:20.02,0:02:21.65,Default,,0,0,0,,[chomping]
+Dialogue: 0,0:02:21.68,0:02:23.18,Default,,0,0,0,,[growling]
+Dialogue: 0,0:02:25.60,0:02:26.85,Default,,0,0,0,,Ah!
+Dialogue: 0,0:02:30.48,0:02:32.69,Default,,0,0,0,,Ah!
+Dialogue: 0,0:02:32.74,0:02:36.20,Default,,0,0,0,,- Oh, forget this.
+Dialogue: 0,0:02:40.74,0:02:41.87,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:02:45.54,0:02:47.38,Default,,0,0,0,,[chomping]
+Dialogue: 0,0:02:47.42,0:02:49.51,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:02:50.38,0:02:53.43,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:03:04.60,0:03:06.69,Default,,0,0,0,,[squeaking]
+Dialogue: 0,0:03:15.28,0:03:17.32,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:03:18.49,0:03:20.58,Default,,0,0,0,,[breathing heavily]
+Dialogue: 0,0:03:22.04,0:03:25.00,Default,,0,0,0,,Kirk, Kirk,
+Dialogue: 0,0:03:25.04,0:03:27.25,Default,,0,0,0,,Nothing... maybe.
+Dialogue: 0,0:03:27.29,0:03:28.75,Default,,0,0,0,,I'm not sure.
+Dialogue: 0,0:03:28.79,0:03:30.63,Default,,0,0,0,,Another nightmare?
+Dialogue: 0,0:03:30.67,0:03:32.59,Default,,0,0,0,,You've been having
+Dialogue: 0,0:03:32.63,0:03:34.88,Default,,0,0,0,,Is there something
+Dialogue: 0,0:03:38.97,0:03:40.14,Default,,0,0,0,,Then lie down.
+Dialogue: 0,0:03:40.18,0:03:42.18,Default,,0,0,0,,Go back to sleep.
+Dialogue: 0,0:03:42.22,0:03:44.35,Default,,0,0,0,,Uh, I need some air.
+Dialogue: 0,0:03:46.39,0:03:48.06,Default,,0,0,0,,splat
+Dialogue: 0,0:03:48.10,0:03:49.89,Default,,0,0,0,,Urgh!
+Dialogue: 0,0:03:49.94,0:03:51.27,Default,,0,0,0,,Now what?
+Dialogue: 0,0:03:51.31,0:03:53.86,Default,,0,0,0,,Uh, nothing.
+Dialogue: 0,0:03:54.61,0:03:56.65,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:04:10.00,0:04:12.38,Default,,0,0,0,,I'm telling you,
+Dialogue: 0,0:04:12.42,0:04:14.17,Default,,0,0,0,,A monstrosity.
+Dialogue: 0,0:04:14.21,0:04:16.50,Default,,0,0,0,,The wing span
+Dialogue: 0,0:04:16.55,0:04:18.89,Default,,0,0,0,,(male #1)
+Dialogue: 0,0:04:18.93,0:04:20.85,Default,,0,0,0,,'Look what it did
+Dialogue: 0,0:04:20.89,0:04:24.06,Default,,0,0,0,,Uh-huh. Thanks. Yeah, we'll,
+Dialogue: 0,0:04:27.27,0:04:28.90,Default,,0,0,0,,[engine starts]
+Dialogue: 0,0:04:32.90,0:04:35.57,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:04:35.61,0:04:36.90,Default,,0,0,0,,beep
+Dialogue: 0,0:04:36.94,0:04:38.44,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:04:38.49,0:04:40.41,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:04:40.45,0:04:42.49,Default,,0,0,0,,[engine rumbling]
+Dialogue: 0,0:04:47.45,0:04:48.58,Default,,0,0,0,,Alfred.
+Dialogue: 0,0:04:49.96,0:04:51.59,Default,,0,0,0,,Trouble, Master Bruce?
+Dialogue: 0,0:04:51.63,0:04:52.92,Default,,0,0,0,,You could say that.
+Dialogue: 0,0:04:52.96,0:04:54.80,Default,,0,0,0,,Reports of a huge bat creature
+Dialogue: 0,0:04:54.84,0:04:56.68,Default,,0,0,0,,the size of a man.
+Dialogue: 0,0:04:57.80,0:04:59.80,Default,,0,0,0,,Remind you of anybody?
+Dialogue: 0,0:05:00.97,0:05:02.60,Default,,0,0,0,,(Alfred)
+Dialogue: 0,0:05:02.64,0:05:05.35,Default,,0,0,0,,'indeed, sir, it does. '
+Dialogue: 0,0:05:05.39,0:05:06.85,Default,,0,0,0,,I take it Dr. Langstrom
+Dialogue: 0,0:05:06.89,0:05:09.31,Default,,0,0,0,,has somehow become
+Dialogue: 0,0:05:09.35,0:05:11.10,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:05:11.15,0:05:13.36,Default,,0,0,0,,You don't suppose
+Dialogue: 0,0:05:13.40,0:05:14.74,Default,,0,0,0,,of his again, do you?
+Dialogue: 0,0:05:14.77,0:05:16.52,Default,,0,0,0,,I don't know, but I know
+Dialogue: 0,0:05:16.57,0:05:18.45,Default,,0,0,0,,where I can find the answer.
+Dialogue: 0,0:05:19.28,0:05:21.87,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:05:21.91,0:05:23.04,Default,,0,0,0,,Huh?
+Dialogue: 0,0:05:26.41,0:05:27.66,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:05:32.54,0:05:34.50,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:05:39.97,0:05:42.26,Default,,0,0,0,,Dad. Where is he, dad?
+Dialogue: 0,0:05:42.30,0:05:44.55,Default,,0,0,0,,I'm not your
+Dialogue: 0,0:05:44.59,0:05:47.47,Default,,0,0,0,,He won't even work
+Dialogue: 0,0:05:47.51,0:05:49.26,Default,,0,0,0,,Can't you see I'm worried?
+Dialogue: 0,0:05:49.31,0:05:51.06,Default,,0,0,0,,He's experimenting again
+Dialogue: 0,0:05:51.10,0:05:53.56,Default,,0,0,0,,with the bat mutagen.
+Dialogue: 0,0:05:53.60,0:05:55.56,Default,,0,0,0,,Well, I wouldn't know
+Dialogue: 0,0:05:55.61,0:05:58.20,Default,,0,0,0,,He's been holed up in there
+Dialogue: 0,0:05:58.23,0:05:59.65,Default,,0,0,0,,Why don't you
+Dialogue: 0,0:05:59.69,0:06:02.36,Default,,0,0,0,,I'm busy enough
+Dialogue: 0,0:06:03.78,0:06:05.87,Default,,0,0,0,,[bubbling]
+Dialogue: 0,0:06:12.96,0:06:16.05,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:21.92,0:06:23.92,Default,,0,0,0,,(Francine)
+Dialogue: 0,0:06:23.97,0:06:25.85,Default,,0,0,0,,'I won't go through it. '
+Dialogue: 0,0:06:25.89,0:06:27.81,Default,,0,0,0,,Francine.
+Dialogue: 0,0:06:27.85,0:06:30.10,Default,,0,0,0,,Why, Kirk?
+Dialogue: 0,0:06:30.14,0:06:32.39,Default,,0,0,0,,You promised.
+Dialogue: 0,0:06:32.43,0:06:34.23,Default,,0,0,0,,It's-it's not
+Dialogue: 0,0:06:34.27,0:06:36.15,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:06:38.48,0:06:41.44,Default,,0,0,0,,I'm sick and tired of cleaning
+Dialogue: 0,0:06:41.48,0:06:44.69,Default,,0,0,0,,- So, people have spotted it?
+Dialogue: 0,0:06:44.74,0:06:46.37,Default,,0,0,0,,You must have some kind
+Dialogue: 0,0:06:46.41,0:06:48.50,Default,,0,0,0,,to take that
+Dialogue: 0,0:06:48.53,0:06:51.37,Default,,0,0,0,,What? You think
+Dialogue: 0,0:06:51.41,0:06:52.95,Default,,0,0,0,,If I am transforming
+Dialogue: 0,0:06:53.00,0:06:55.46,Default,,0,0,0,,then that thing's
+Dialogue: 0,0:06:55.50,0:06:58.00,Default,,0,0,0,,I'm not taking the formula.
+Dialogue: 0,0:06:58.04,0:06:59.88,Default,,0,0,0,,Stop it. Stop it!
+Dialogue: 0,0:06:59.92,0:07:01.63,Default,,0,0,0,,I'm sick of hearing
+Dialogue: 0,0:07:01.67,0:07:04.63,Default,,0,0,0,,I'm sick of my life.
+Dialogue: 0,0:07:04.67,0:07:07.26,Default,,0,0,0,,Francy! Francy, wait!
+Dialogue: 0,0:07:07.30,0:07:09.80,Default,,0,0,0,,If you haven't been
+Dialogue: 0,0:07:09.85,0:07:10.81,Default,,0,0,0,,what's all this?
+Dialogue: 0,0:07:10.85,0:07:12.10,Default,,0,0,0,,What do you think?
+Dialogue: 0,0:07:12.14,0:07:14.48,Default,,0,0,0,,I've been trying
+Dialogue: 0,0:07:14.52,0:07:17.15,Default,,0,0,0,,Obviously, your so-called
+Dialogue: 0,0:07:17.19,0:07:19.98,Default,,0,0,0,,How could it have,
+Dialogue: 0,0:07:20.02,0:07:21.90,Default,,0,0,0,,Don't you get it yet, Batman?
+Dialogue: 0,0:07:21.94,0:07:24.23,Default,,0,0,0,,You failed.
+Dialogue: 0,0:07:24.28,0:07:27.62,Default,,0,0,0,,Alright, let's prove it.
+Dialogue: 0,0:07:27.66,0:07:30.29,Default,,0,0,0,,- What are you doing?
+Dialogue: 0,0:07:30.33,0:07:33.83,Default,,0,0,0,,I'll run some tests.
+Dialogue: 0,0:07:38.38,0:07:40.67,Default,,0,0,0,,Langstrom, look,
+Dialogue: 0,0:07:40.71,0:07:43.30,Default,,0,0,0,,Save it. You've done
+Dialogue: 0,0:07:47.34,0:07:49.63,Default,,0,0,0,,I'll be in touch.
+Dialogue: 0,0:07:49.68,0:07:51.72,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:08:01.77,0:08:03.02,Default,,0,0,0,,beep
+Dialogue: 0,0:08:03.86,0:08:06.24,Default,,0,0,0,,[squeaking]
+Dialogue: 0,0:08:09.11,0:08:10.49,Default,,0,0,0,,What?
+Dialogue: 0,0:08:17.87,0:08:19.21,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:08:20.75,0:08:21.88,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:08:25.67,0:08:26.88,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:08:28.18,0:08:30.06,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:08:30.09,0:08:32.18,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:08:35.22,0:08:36.72,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:08:39.60,0:08:41.31,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:08:44.07,0:08:46.07,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:08:46.11,0:08:48.20,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:09:00.12,0:09:02.71,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:09:13.68,0:09:15.77,Default,,0,0,0,,[squeaking]
+Dialogue: 0,0:09:18.10,0:09:20.19,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:09:30.57,0:09:32.95,Default,,0,0,0,,[horns blaring]
+Dialogue: 0,0:09:35.99,0:09:37.87,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:09:43.25,0:09:44.79,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:09:48.05,0:09:49.18,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:09:49.21,0:09:51.25,Default,,0,0,0,,[indistinct yelling]
+Dialogue: 0,0:09:56.43,0:09:57.60,Default,,0,0,0,,Huh?
+Dialogue: 0,0:09:58.47,0:09:59.64,Default,,0,0,0,,Look!
+Dialogue: 0,0:10:02.89,0:10:04.73,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:10:06.73,0:10:08.07,Default,,0,0,0,,bang
+Dialogue: 0,0:10:08.98,0:10:11.15,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:10:23.92,0:10:25.34,Default,,0,0,0,,[horn blaring]
+Dialogue: 0,0:10:25.38,0:10:27.34,Default,,0,0,0,,The end of a perfect day.
+Dialogue: 0,0:10:28.04,0:10:29.46,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:10:32.42,0:10:33.71,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:10:40.39,0:10:42.43,Default,,0,0,0,,[bats squeaking]
+Dialogue: 0,0:10:45.98,0:10:48.11,Default,,0,0,0,,Indeed, Master Bruce,
+Dialogue: 0,0:10:48.15,0:10:50.57,Default,,0,0,0,,that with a bit more luck,
+Dialogue: 0,0:10:53.40,0:10:56.11,Default,,0,0,0,,I think I got
+Dialogue: 0,0:10:58.58,0:11:00.54,Default,,0,0,0,,Well, if she's not
+Dialogue: 0,0:11:00.58,0:11:02.50,Default,,0,0,0,,could you page her, please?
+Dialogue: 0,0:11:02.54,0:11:04.71,Default,,0,0,0,,This is her husband.
+Dialogue: 0,0:11:04.75,0:11:08.46,Default,,0,0,0,,Langstrom... I have news.
+Dialogue: 0,0:11:08.50,0:11:09.96,Default,,0,0,0,,Francine's gone.
+Dialogue: 0,0:11:10.00,0:11:11.54,Default,,0,0,0,,She really left me.
+Dialogue: 0,0:11:11.59,0:11:13.09,Default,,0,0,0,,Not that I can blame her.
+Dialogue: 0,0:11:13.13,0:11:14.97,Default,,0,0,0,,Who wants to live
+Dialogue: 0,0:11:15.01,0:11:18.35,Default,,0,0,0,,You're not a monster,
+Dialogue: 0,0:11:18.39,0:11:20.89,Default,,0,0,0,,My tests showed that
+Dialogue: 0,0:11:20.93,0:11:22.22,Default,,0,0,0,,did work after all.
+Dialogue: 0,0:11:22.27,0:11:25.11,Default,,0,0,0,,I also got a sample
+Dialogue: 0,0:11:25.14,0:11:26.39,Default,,0,0,0,,and after comparing them
+Dialogue: 0,0:11:26.44,0:11:29.11,Default,,0,0,0,,I'm certain the monster
+Dialogue: 0,0:11:29.15,0:11:30.61,Default,,0,0,0,,a new bat creature.
+Dialogue: 0,0:11:30.65,0:11:32.65,Default,,0,0,0,,We're both off the hook.
+Dialogue: 0,0:11:32.69,0:11:35.19,Default,,0,0,0,,But if it's not me, then--
+Dialogue: 0,0:11:35.24,0:11:36.91,Default,,0,0,0,,Let me worry about that.
+Dialogue: 0,0:11:36.95,0:11:39.20,Default,,0,0,0,,- You've got other problems.
+Dialogue: 0,0:11:39.24,0:11:41.49,Default,,0,0,0,,Maybe I can catch her
+Dialogue: 0,0:11:41.54,0:11:43.71,Default,,0,0,0,,You're sure
+Dialogue: 0,0:11:43.74,0:11:46.41,Default,,0,0,0,,Don't worry,
+Dialogue: 0,0:11:52.00,0:11:53.13,Default,,0,0,0,,click
+Dialogue: 0,0:12:00.09,0:12:03.76,Default,,0,0,0,,(March)
+Dialogue: 0,0:12:03.81,0:12:06.06,Default,,0,0,0,,Or I'll fill you
+Dialogue: 0,0:12:06.10,0:12:08.10,Default,,0,0,0,,you'll be out for a week.
+Dialogue: 0,0:12:08.14,0:12:09.72,Default,,0,0,0,,You couldn't leave it alone
+Dialogue: 0,0:12:09.77,0:12:11.23,Default,,0,0,0,,could you, March?
+Dialogue: 0,0:12:11.27,0:12:13.19,Default,,0,0,0,,You've recreated the mutagen.
+Dialogue: 0,0:12:13.23,0:12:14.48,Default,,0,0,0,,Recreated it?
+Dialogue: 0,0:12:14.53,0:12:15.78,Default,,0,0,0,,I've refined it
+Dialogue: 0,0:12:15.82,0:12:17.36,Default,,0,0,0,,at night, on my own
+Dialogue: 0,0:12:17.40,0:12:18.86,Default,,0,0,0,,so the others wouldn't know.
+Dialogue: 0,0:12:18.91,0:12:20.25,Default,,0,0,0,,I still believe
+Dialogue: 0,0:12:20.28,0:12:22.12,Default,,0,0,0,,only a creature
+Dialogue: 0,0:12:22.16,0:12:25.50,Default,,0,0,0,,can survive the next
+Dialogue: 0,0:12:25.54,0:12:26.71,Default,,0,0,0,,And it will!
+Dialogue: 0,0:12:26.75,0:12:28.17,Default,,0,0,0,,My new serum could be
+Dialogue: 0,0:12:28.21,0:12:30.84,Default,,0,0,0,,even more powerful
+Dialogue: 0,0:12:32.25,0:12:34.04,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:12:34.09,0:12:36.51,Default,,0,0,0,,Could be?
+Dialogue: 0,0:12:36.55,0:12:38.13,Default,,0,0,0,,I needed to test it
+Dialogue: 0,0:12:38.17,0:12:39.55,Default,,0,0,0,,but before I had the chance.
+Dialogue: 0,0:12:39.59,0:12:41.63,Default,,0,0,0,,You mean,
+Dialogue: 0,0:12:41.68,0:12:43.01,Default,,0,0,0,,Of course not.
+Dialogue: 0,0:12:43.05,0:12:45.01,Default,,0,0,0,,The experimental batch
+Dialogue: 0,0:12:45.06,0:12:47.06,Default,,0,0,0,,- I'll have to--
+Dialogue: 0,0:12:47.10,0:12:49.06,Default,,0,0,0,,I'd been working
+Dialogue: 0,0:12:49.10,0:12:51.44,Default,,0,0,0,,I was just completing
+Dialogue: 0,0:12:51.48,0:12:54.40,Default,,0,0,0,,{\i1}Francine burst in. {\i0}
+Dialogue: 0,0:12:54.44,0:12:56.53,Default,,0,0,0,,{\i1}You have to understand{\i0}
+Dialogue: 0,0:12:56.57,0:12:58.95,Default,,0,0,0,,{\i1}I accidentally{\i0}
+Dialogue: 0,0:12:58.99,0:13:01.41,Default,,0,0,0,,{\i1}The whole night's work ruined. {\i0}
+Dialogue: 0,0:13:01.45,0:13:03.33,Default,,0,0,0,,{\i1}Francine never guessed{\i0}
+Dialogue: 0,0:13:03.37,0:13:05.58,Default,,0,0,0,,{\i1}She even helped me{\i0}
+Dialogue: 0,0:13:05.62,0:13:07.50,Default,,0,0,0,,{\i1}all that glass. {\i0}
+Dialogue: 0,0:13:09.29,0:13:11.54,Default,,0,0,0,,Oh, oh, my Lord!
+Dialogue: 0,0:13:11.58,0:13:12.83,Default,,0,0,0,,Francine!
+Dialogue: 0,0:13:12.88,0:13:15.72,Default,,0,0,0,,The mutagen,
+Dialogue: 0,0:13:15.75,0:13:17.29,Default,,0,0,0,,Oh, no!
+Dialogue: 0,0:13:17.34,0:13:18.72,Default,,0,0,0,,[March sobbing]
+Dialogue: 0,0:13:20.72,0:13:22.43,Default,,0,0,0,,Is that what
+Dialogue: 0,0:13:22.47,0:13:23.80,Default,,0,0,0,,your daughter's life
+Dialogue: 0,0:13:23.84,0:13:26.14,Default,,0,0,0,,before you end this insanity?
+Dialogue: 0,0:13:43.62,0:13:45.50,Default,,0,0,0,,[airplane whirring]
+Dialogue: 0,0:13:55.34,0:13:57.13,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:13:59.13,0:14:00.80,Default,,0,0,0,,How can I help you, ma'am?
+Dialogue: 0,0:14:00.84,0:14:02.88,Default,,0,0,0,,I'm afraid
+Dialogue: 0,0:14:02.93,0:14:04.52,Default,,0,0,0,,Uh, could you get me
+Dialogue: 0,0:14:04.55,0:14:05.80,Default,,0,0,0,,Certainly.
+Dialogue: 0,0:14:12.77,0:14:15.69,Default,,0,0,0,,Kirk, of all
+Dialogue: 0,0:14:15.73,0:14:16.77,Default,,0,0,0,,I told you--
+Dialogue: 0,0:14:16.82,0:14:17.95,Default,,0,0,0,,No, Francine
+Dialogue: 0,0:14:17.98,0:14:20.07,Default,,0,0,0,,this time I talk, you listen.
+Dialogue: 0,0:14:20.11,0:14:22.95,Default,,0,0,0,,Whoever the creature is,
+Dialogue: 0,0:14:22.99,0:14:24.95,Default,,0,0,0,,The Batman can prove it.
+Dialogue: 0,0:14:24.99,0:14:27.41,Default,,0,0,0,,But-but how? Who?
+Dialogue: 0,0:14:27.45,0:14:30.20,Default,,0,0,0,,What's the difference
+Dialogue: 0,0:14:31.45,0:14:33.54,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:14:37.46,0:14:38.50,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:14:38.55,0:14:39.55,Default,,0,0,0,,Honey, what's wrong?
+Dialogue: 0,0:14:39.59,0:14:42.80,Default,,0,0,0,,I.. I-I don't know.
+Dialogue: 0,0:14:43.63,0:14:46.05,Default,,0,0,0,,[moaning]
+Dialogue: 0,0:14:51.89,0:14:53.14,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:14:53.18,0:14:55.27,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:14:59.69,0:15:01.11,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:15:01.15,0:15:03.78,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:15:03.82,0:15:04.86,Default,,0,0,0,,[banging]
+Dialogue: 0,0:15:06.82,0:15:08.53,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:15:08.58,0:15:10.00,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:15:12.75,0:15:14.42,Default,,0,0,0,,[shrieking]
+Dialogue: 0,0:15:18.00,0:15:20.09,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:15:22.21,0:15:24.13,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:15:26.18,0:15:28.10,Default,,0,0,0,,[all screaming]
+Dialogue: 0,0:15:28.97,0:15:30.89,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:15:30.93,0:15:32.77,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:15:34.23,0:15:35.98,Default,,0,0,0,,Francine!
+Dialogue: 0,0:15:38.06,0:15:39.73,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:15:39.77,0:15:41.69,Default,,0,0,0,,bang bang
+Dialogue: 0,0:15:43.61,0:15:45.70,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:15:49.32,0:15:50.82,Default,,0,0,0,,Francine!
+Dialogue: 0,0:15:57.42,0:15:59.51,Default,,0,0,0,,[indistinct shouting]
+Dialogue: 0,0:16:01.17,0:16:03.26,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:07.80,0:16:09.89,Default,,0,0,0,,- Cabin pressure dropping.
+Dialogue: 0,0:16:09.93,0:16:13.60,Default,,0,0,0,,Pan-con 144 to GCX control.
+Dialogue: 0,0:16:13.64,0:16:15.43,Default,,0,0,0,,'Requesting clearance
+Dialogue: 0,0:16:15.48,0:16:17.65,Default,,0,0,0,,'immediately. Do you copy?'
+Dialogue: 0,0:16:19.65,0:16:21.69,Default,,0,0,0,,[airplane droning]
+Dialogue: 0,0:16:21.73,0:16:24.69,Default,,0,0,0,,[passenger screaming]
+Dialogue: 0,0:16:24.73,0:16:26.40,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:16:26.44,0:16:27.57,Default,,0,0,0,,Hold on!
+Dialogue: 0,0:16:27.61,0:16:29.65,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:16:38.25,0:16:40.34,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:16:44.00,0:16:46.09,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:16:50.59,0:16:51.72,Default,,0,0,0,,beep
+Dialogue: 0,0:16:57.52,0:16:59.61,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:17:06.40,0:17:08.53,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:17:12.45,0:17:14.54,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:17:26.71,0:17:28.21,Default,,0,0,0,,swoosh
+Dialogue: 0,0:17:31.63,0:17:32.97,Default,,0,0,0,,swoosh
+Dialogue: 0,0:17:34.51,0:17:36.55,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:17:50.53,0:17:52.16,Default,,0,0,0,,swoosh
+Dialogue: 0,0:17:54.91,0:17:56.45,Default,,0,0,0,,swoosh
+Dialogue: 0,0:17:57.74,0:17:59.78,Default,,0,0,0,,[squeaking]
+Dialogue: 0,0:18:13.55,0:18:16.60,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:18:48.71,0:18:51.80,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:19:03.31,0:19:04.52,Default,,0,0,0,,[gunshot]
+Dialogue: 0,0:19:07.40,0:19:08.69,Default,,0,0,0,,[squeaks]
+Dialogue: 0,0:19:11.23,0:19:12.32,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:19:12.36,0:19:13.74,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:14.86,0:19:16.95,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:27.25,0:19:29.54,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:19:36.76,0:19:38.14,Default,,0,0,0,,[shrieking]
+Dialogue: 0,0:19:40.89,0:19:41.98,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:19:42.02,0:19:43.60,Default,,0,0,0,,Ugh! Ahh!
+Dialogue: 0,0:19:44.02,0:19:45.23,Default,,0,0,0,,Ah.
+Dialogue: 0,0:19:46.73,0:19:48.82,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:52.78,0:19:54.16,Default,,0,0,0,,[shrieking]
+Dialogue: 0,0:19:57.32,0:19:59.36,Default,,0,0,0,,[panting]
+Dialogue: 0,0:20:00.78,0:20:02.03,Default,,0,0,0,,wham
+Dialogue: 0,0:20:13.96,0:20:14.92,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:20:14.96,0:20:16.05,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:20:17.97,0:20:20.06,Default,,0,0,0,,[shrieking]
+Dialogue: 0,0:20:21.10,0:20:24.19,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:20:32.65,0:20:34.19,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:20:37.70,0:20:39.28,Default,,0,0,0,,Kirk.
+Dialogue: 0,0:20:39.32,0:20:41.41,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:20:43.99,0:20:45.20,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:20:48.33,0:20:49.67,Default,,0,0,0,,'Ahh. '
+Dialogue: 0,0:20:50.37,0:20:51.62,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:20:52.38,0:20:54.47,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:20:54.50,0:20:56.63,Default,,0,0,0,,(Kirk)
+Dialogue: 0,0:20:56.67,0:20:59.97,Default,,0,0,0,,And this time
+Dialogue: 0,0:21:03.68,0:21:05.06,Default,,0,0,0,,Kirk.
+Dialogue: 0,0:21:05.10,0:21:07.69,Default,,0,0,0,,The nightmare's finally over.
+Dialogue: 0,0:21:13.69,0:21:16.28,Default,,0,0,0,,[theme music]
